@@ -190,6 +190,12 @@ Table Entrega {
 
 ---
 
+1. Clone o repositório:
+	 ```bash
+	 git clone https://github.com/laineanalistasistemas/ecommerce.git
+	 ```
+2. Utilize o arquivo `esquema_logico.sql` para criar as tabelas em seu banco de dados favorito (PostgreSQL recomendado).
+3. Adapte, evolua e compartilhe este modelo em seu portfólio!
 
 ---
 
